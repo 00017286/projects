@@ -1,6 +1,8 @@
 The project is devoted to the comprehensive analysis of aviation incident data to identify risk patterns in wildlife strikes.
 
-_**The full description of the project and the application itself can be found in the WILDLIFE_STRIKES_REPORT.pdf file.**_
+_**1. The full description of the project and the application itself can be found in the WILDLIFE_STRIKES_REPORT.pdf file.**_
+
+**_2. The video demonstration of the project can be found in the video_demonstration_1st_part.mp4 file._**
 
 Throughout the project the following actions were carried out:
 - Designed a star-schema data warehouse and OLAP cube for multidimensional insights.
