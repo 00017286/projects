@@ -1,3 +1,6 @@
+The project is carried out solely by Polina Dolgopolova.
+--------------------------------------------------------
+
 The project is devoted to the comprehensive analysis of aviation incident data to identify risk patterns in wildlife strikes.
 
 _**1. The full description of the project and the application itself can be found in the WILDLIFE_STRIKES_REPORT.pdf file.**_
